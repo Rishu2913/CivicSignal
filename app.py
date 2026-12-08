@@ -1,5 +1,6 @@
-
 import streamlit as st
+from views.complaint_form import show_complaint_form
+
 
 st.set_page_config(
     page_title="CivicSignal",
@@ -8,9 +9,8 @@ st.set_page_config(
 )
 
 st.title("🏙️ CivicSignal")
-
 st.subheader("AI-Powered Public Complaint Intelligence System")
 
-st.write("Welcome to CivicSignal!")
+st.divider()
 
-st.write("Report civic issues and help improve your community.")
+show_complaint_form()
